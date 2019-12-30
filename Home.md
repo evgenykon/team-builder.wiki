@@ -6,5 +6,5 @@ Also, we create prototypes: https://r3tvm.draftium.site
 
 Used soft:
 - Prototypes https://draftium.com/
-- IDE: [https://code.visualstudio.com](Visual Studio Code)
+- IDE: [Visual Studio Code](https://code.visualstudio.com)
 - Diagrams: http://draw.io
