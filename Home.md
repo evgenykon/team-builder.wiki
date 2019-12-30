@@ -5,6 +5,6 @@ Trying to move with DDD. At this moment we collect [Entities](Entities_ru) and f
 Also, we create prototypes: https://r3tvm.draftium.site
 
 Used soft:
-- Prototypes https://app.draftium.com/
-- IDE: Visual Studio Code
+- Prototypes https://draftium.com/
+- IDE: Visual Studio Code https://code.visualstudio.com
 - Diagrams: http://draw.io
