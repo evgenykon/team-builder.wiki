@@ -8,4 +8,4 @@
 * опрос
 * событие
 
-![er](/static/wiki/team-builder.png)
+![er](../../blob/master/static/wiki/team-builder.png)
