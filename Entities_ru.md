@@ -7,3 +7,5 @@
 * спринт
 * опрос
 * событие
+
+![er](/static/wiki/team-builder.png)
