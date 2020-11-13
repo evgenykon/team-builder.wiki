@@ -8,3 +8,7 @@ Used soft:
 - Prototypes https://draftium.com/
 - IDE: [Visual Studio Code](https://code.visualstudio.com)
 - Diagrams: http://draw.io
+- Frameworks:
+  - Icons: https://icons.getbootstrap.com/
+  - Layout: https://getbootstrap.com/docs/4.0/
+  - Frontend: https://ru.nuxtjs.org/
