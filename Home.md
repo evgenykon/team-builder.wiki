@@ -6,7 +6,6 @@ Also, we create prototypes: https://r3tvm.draftium.site
 
 Used soft:
 - Prototypes https://draftium.com/
-- IDE: [Visual Studio Code](https://code.visualstudio.com)
 - Diagrams: http://draw.io
 - Frameworks:
   - Icons: https://icons.getbootstrap.com/
